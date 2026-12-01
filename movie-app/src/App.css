@@ -1,7 +1,7 @@
 body {
   font-family: Arial, sans-serif;
-  background-color: #050505; 
-  color: #e0e0e0; 
+  background-color: #f4f7fa; /* Light grey-blue background */
+  color: #1a2530; /* Dark slate text */
   margin: 0;
   padding: 20px;
   display: flex;
@@ -9,54 +9,61 @@ body {
 }
 
 .app-container {
-  background: #141414; 
-  padding: 20px;
-  border-radius: 8px;
+  background: #ffffff; /* Clean white container */
+  padding: 25px;
+  border-radius: 10px;
   width: 100%;
   max-width: 500px;
-  border: 1px solid #3d0c14; 
-  box-shadow: 0 4px 15px rgba(128, 0, 32, 0.2); 
+  border: 1px solid #d0dfef;
+  box-shadow: 0 4px 15px rgba(15, 76, 129, 0.08);
 }
 
 h1 {
   text-align: center;
-  color: #9e1b32; 
+  color: #0f4c81; /* Deep Royal Blue */
   margin-top: 0;
 }
 
 .form-container {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 12px;
   margin-bottom: 25px;
 }
 
 input, select {
   padding: 10px;
-  background-color: #1f1f1f;
-  color: #ffffff;
-  border: 1px solid #3d0c14;
-  border-radius: 4px;
-  font-size: 16px;
+  background-color: #ffffff;
+  color: #1a2530;
+  border: 1px solid #b8cce4;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #0f4c81;
+  box-shadow: 0 0 5px rgba(15, 76, 129, 0.25);
 }
 
 input::placeholder {
-  color: #888888;
+  color: #8fa0b5;
 }
 
 .add-btn {
-  background-color: #9e1b32; 
-  color: white;
+  background-color: #0f4c81; /* Royal Blue */
+  color: #ffffff;
   border: none;
-  padding: 10px;
-  border-radius: 4px;
+  padding: 12px;
+  border-radius: 6px;
   cursor: pointer;
   font-size: 16px;
   font-weight: bold;
+  transition: background-color 0.2s;
 }
 
 .add-btn:hover {
-  background-color: #7a1526; 
+  background-color: #0b3861; /* Darker blue on hover */
 }
 
 .movies-list {
@@ -66,34 +73,8 @@ input::placeholder {
 }
 
 .movie-card {
-  background: #1f1f1f;
+  background: #eef4fb; /* Light blue tint card */
   padding: 15px;
-  border-radius: 6px;
-  border-left: 5px solid #9e1b32; 
-}
-
-.movie-card h3 {
-  margin: 0 0 10px 0;
-  color: #ffffff;
-}
-
-.movie-card p {
-  margin: 5px 0;
-  color: #cccccc;
-}
-
-.delete-btn {
-  background-color: transparent;
-  color: #ff4d4d; 
-  border: 1px solid #ff4d4d;
-  padding: 5px 10px;
-  border-radius: 4px;
-  cursor: pointer;
-  margin-top: 10px;
-  font-size: 14px;
-}
-
-.delete-btn:hover {
-  background-color: #ff4d4d;
-  color: #141414;
+  border-radius: 8px;
+  border-left: 5px solid #0f4c81; 
 }
